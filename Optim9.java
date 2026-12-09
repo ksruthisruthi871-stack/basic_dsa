@@ -18,6 +18,6 @@ public class Optim9 {
                 map.getOrDefault(target1, 0));
 
         System.out.println("Frequency of " + target2 + " = " +
-                map.getOrDefault(taBrute10.javarget2, 0));
+                map.getOrDefault(target2, 0));
     }
 }

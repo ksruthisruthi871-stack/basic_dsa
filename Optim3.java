@@ -16,4 +16,3 @@ public class Optim3 {
         System.out.println("Largest digit = " + largest);
     }
 } 
-}

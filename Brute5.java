@@ -18,8 +18,9 @@ public class Brute5 {
 
         if (duplicate)
             System.out.println("Duplicate elements found");
-        elseOptim5.java
+        else{
         
             System.out.println("No duplicate elements");
+        }
     }
 }

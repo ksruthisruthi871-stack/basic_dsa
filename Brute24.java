@@ -9,7 +9,9 @@ public class Brute24 {
 
         if (str.equals(reverse))
             System.out.println("Palindrome");
-        else
+        else{
+            System.out.println("Not a Palindrome");
+        }
      
         }
         
